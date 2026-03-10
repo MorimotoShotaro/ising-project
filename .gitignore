@@ -1,0 +1,6 @@
+# Julia
+*.jl.cov
+*.jl.mem
+/Manifest.toml
+*.log
+.DS_Store
